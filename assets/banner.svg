@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Arnold Fernando, software developer and IT instructor">
+<rect width="1200" height="340" rx="14" fill="#0E1F1A"/>
+<path d="M955 91L1001 114L955 137L909 114Z" fill="#24483D"/>
+<path d="M909 114L955 137V171L909 148Z" fill="#1A372F"/>
+<path d="M1001 114L955 137V171L1001 148Z" fill="#142B25"/>
+<path d="M1005 80L1051 103L1005 126L959 103Z" fill="#2F7D62"/>
+<path d="M959 103L1005 126V196L959 173Z" fill="#1F5B47"/>
+<path d="M1051 103L1005 126V196L1051 173Z" fill="#174536"/>
+<path d="M1055 147L1101 170L1055 193L1009 170Z" fill="#24483D"/>
+<path d="M1009 170L1055 193V221L1009 198Z" fill="#1A372F"/>
+<path d="M1101 170L1055 193V221L1101 198Z" fill="#142B25"/>
+<path d="M1105 148L1151 171L1105 194L1059 171Z" fill="#24483D"/>
+<path d="M1059 171L1105 194V246L1059 223Z" fill="#1A372F"/>
+<path d="M1151 171L1105 194V246L1151 223Z" fill="#142B25"/>
+<path d="M905 92L951 115L905 138L859 115Z" fill="#2F7D62"/>
+<path d="M859 115L905 138V196L859 173Z" fill="#1F5B47"/>
+<path d="M951 115L905 138V196L951 173Z" fill="#174536"/>
+<path d="M955 55L1001 78L955 101L909 78Z" fill="#2F7D62"/>
+<path d="M909 78L955 101V221L909 198Z" fill="#1F5B47"/>
+<path d="M1001 78L955 101V221L1001 198Z" fill="#174536"/>
+<path d="M1005 116L1051 139L1005 162L959 139Z" fill="#24483D"/>
+<path d="M959 139L1005 162V246L959 223Z" fill="#1A372F"/>
+<path d="M1051 139L1005 162V246L1051 223Z" fill="#142B25"/>
+<path d="M1055 195L1101 218L1055 241L1009 218Z" fill="#24483D"/>
+<path d="M1009 218L1055 241V271L1009 248Z" fill="#1A372F"/>
+<path d="M1101 218L1055 241V271L1101 248Z" fill="#142B25"/>
+<path d="M855 149L901 172L855 195L809 172Z" fill="#24483D"/>
+<path d="M809 172L855 195V221L809 198Z" fill="#1A372F"/>
+<path d="M901 172L855 195V221L901 198Z" fill="#142B25"/>
+<path d="M905 136L951 159L905 182L859 159Z" fill="#24483D"/>
+<path d="M859 159L905 182V246L859 223Z" fill="#1A372F"/>
+<path d="M951 159L905 182V246L951 223Z" fill="#142B25"/>
+<path d="M955 75L1001 98L955 121L909 98Z" fill="#F2B84B"/>
+<path d="M909 98L955 121V271L909 248Z" fill="#C98A22"/>
+<path d="M1001 98L955 121V271L1001 248Z" fill="#9A6512"/>
+<path d="M1005 178L1051 201L1005 224L959 201Z" fill="#2F7D62"/>
+<path d="M959 201L1005 224V296L959 273Z" fill="#1F5B47"/>
+<path d="M1051 201L1005 224V296L1051 273Z" fill="#174536"/>
+<path d="M805 156L851 179L805 202L759 179Z" fill="#24483D"/>
+<path d="M759 179L805 202V246L759 223Z" fill="#1A372F"/>
+<path d="M851 179L805 202V246L851 223Z" fill="#142B25"/>
+<path d="M855 195L901 218L855 241L809 218Z" fill="#2F7D62"/>
+<path d="M809 218L855 241V271L809 248Z" fill="#1F5B47"/>
+<path d="M901 218L855 241V271L901 248Z" fill="#174536"/>
+<path d="M905 192L951 215L905 238L859 215Z" fill="#24483D"/>
+<path d="M859 215L905 238V296L859 273Z" fill="#1A372F"/>
+<path d="M951 215L905 238V296L951 273Z" fill="#142B25"/>
+<path d="M955 179L1001 202L955 225L909 202Z" fill="#2F7D62"/>
+<path d="M909 202L955 225V321L909 298Z" fill="#1F5B47"/>
+<path d="M1001 202L955 225V321L1001 298Z" fill="#174536"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="64" y="150" font-size="66" font-weight="700" fill="#F4F1E8">Arnold Fernando</text>
+<text x="66" y="202" font-size="28" fill="#F2B84B">Software developer and IT instructor</text>
+<text x="66" y="244" font-size="22" fill="#A9BDB4">Cagayan, Philippines</text>
+</g>
+</svg>
