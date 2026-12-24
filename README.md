@@ -6,7 +6,6 @@ I build software for schools and small businesses, and I teach IT at Cagayan Sta
 
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
-| [**SolarFalcon**](https://github.com/ArnoldFernando/solarfalcon) | Offline-first Android app for solar PV design: system sizing, bills of materials, quotations and PDF reports | React Native, Expo |
 | [**Present**](https://github.com/ArnoldFernando/present-school-attendance) | Classroom attendance by face recognition, running fully on the phone with no cloud | Kotlin, TensorFlow Lite |
 | [**Valena V2**](https://github.com/ArnoldFernando/Valena-V2) | New version of the Valena Coffee web app, with online ordering and GCash payments | Laravel, PHP |
 | [**CSU Lal-lo POS**](https://github.com/ArnoldFernando/csu-lallo-pos) | Point of sale with inventory and sales monitoring for the campus | Next.js, Prisma |
